@@ -51,4 +51,4 @@ Gemma-3-4B	fs_cot (best prompt)	0.9183 (281/306)	1.0000	—	—
 Gemma-3-4B + LoRA	SFT v1 (1,215 Qwen3 PAL)	0.9771 (299/306)	1.0000	100%	0.98876
 Gemma-3-4B + LoRA	SFT v2 (+320 synthetic = 1,535)	0.9967 (305/306)	1.0000	100%	0.99906
 
-
+Run instructions on HF model card
